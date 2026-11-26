@@ -1,6 +1,6 @@
 # Hello! 👋 I’m Fachrul.
 
-I'm passionate about technology, particularly in software engineering and backend development. With over 4 years of experience as a Backend Engineer, I've developed a solid background working in fintech and retail industries. My focus is on building scalable, efficient, and high-performing systems that solve real-world challenges.
+I'm passionate about technology, particularly in software engineering and backend development. With over 5+ years of experience as a Backend Engineer, I've developed a solid background working in fintech and retail industries. My focus is on building scalable, efficient, and high-performing systems that solve real-world challenges.
 
 ## Tech Stack
 - Languages: Go, JavaScript, PHP, C# (.NET)
